@@ -72,7 +72,8 @@ function main() {
         geofs[_0x13edf9(0x163)]['instance'][_0x13edf9(0x16b)]['setLinearVelocity']([_0x5497ae, _0x1082b7, 0x0]);
     }, pushback[_0x76c3fa(0x16f)] = function(_0x136d38) {
         const _0x3613ab = _0x76c3fa;
-        pushback[_0x3613ab(0x15d)] = _0x136d38, geofs[_0x3613ab(0x12a)]['values'][_0x3613ab(0x141)] = _0x136d38;
+pushback[_0x3613ab(0x15d)] = _0x136d38, geofs[_0x3613ab(0x12a)]['values'][_0x3613ab(0x141)] = -_0x136d38;
+
     };
     let _0x2e6f7e;
 
@@ -193,7 +194,7 @@ function main() {
                     'type': _0x41d712(0x15f),
                     'axis': 'Z',
                     'value': _0x41d712(0x141),
-                    'ratio': -pushback['defaultYaw']
+                    'ratio': pushback['defaultYaw']
                 }, {
                     'value': _0x41d712(0x135),
                     'type': _0x41d712(0x157),
