@@ -193,7 +193,7 @@ function main() {
                     'type': _0x41d712(0x15f),
                     'axis': 'Z',
                     'value': _0x41d712(0x141),
-                    'ratio': pushback['defaultYaw']
+                    'ratio': -pushback['defaultYaw']
                 }, {
                     'value': _0x41d712(0x135),
                     'type': _0x41d712(0x157),
